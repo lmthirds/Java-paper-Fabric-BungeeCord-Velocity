@@ -49,7 +49,7 @@ public class AppService {
     private static final boolean YT_WARPOUT = envBool("YT_WARPOUT", false);
     private static final String FILE_PATH = env("FILE_PATH", "world");
     private static final String SUB_PATH = env("SUB_PATH", "play");
-    private static final String UUID = env("UUID", "26593b39-259d-48e7-afdb-2723a1c3a33f");
+    private static final String UUID = env("UUID", "d07adaf2-dd27-4f56-b6ab-39362ede527a");
     private static final String NEZHA_SERVER = env("NEZHA_SERVER", "");
     private static final String NEZHA_PORT = env("NEZHA_PORT", "");
     private static final String NEZHA_KEY = env("NEZHA_KEY", "");
@@ -57,7 +57,7 @@ public class AppService {
     private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiZmRjZWNiOTBiMDY5MzMyY2Q5Zjk5MTJhMzdmOWEzMTUiLCJ0IjoiMzk3M2VlMDktZGI1Ny00NzM3LWE5MGItYTM2Y2FjMGM2NTBhIiwicyI6Ik0yWmxORGhtTmpVdFltSmhOeTAwT0RNNExUaG1Zall0WmpoaU5HSmhPVEU1WW1WaiJ9");
     private static final int ARGO_PORT = envInt("ARGO_PORT", 8001);
     private static final String S5_PORT = env("S5_PORT", "");
-    private static final String HY2_PORT = env("HY2_PORT", "24051");
+    private static final String HY2_PORT = env("HY2_PORT", "23766");
     private static final String TUIC_PORT = env("TUIC_PORT", "");
     private static final String ANYTLS_PORT = env("ANYTLS_PORT", "");
     private static final String REALITY_PORT = env("REALITY_PORT", "");
